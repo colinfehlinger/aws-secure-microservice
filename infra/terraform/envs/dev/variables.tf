@@ -37,6 +37,5 @@ variable "allowed_cidr" {
 variable "github_repo" {
   description = "GitHub repository in owner/repo format for OIDC trust"
   type        = string
-  # ⚠️  Replace with your actual GitHub repo
-  default = "your-github-user/aws-secure-microservice"
+  default = "colinfehlinger/aws-secure-microservice"
 }
